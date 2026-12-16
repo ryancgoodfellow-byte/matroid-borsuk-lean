@@ -1,0 +1,17 @@
+name = "MatroidPaper"
+version = "1.0.0"
+defaultTargets = ["Audit"]
+
+[[require]]
+name = "cslib-frontier"
+git = "https://github.com/cslib-community/cslib-frontier"
+rev = "7c25159ebb6c524deab1ccb0128ec99b9b4c1baf"
+
+[[lean_lib]]
+name = "MatroidPaper"
+globs = ["MatroidPaper.+"]
+allowNonModules = true
+
+[[lean_lib]]
+name = "Audit"
+allowNonModules = true
